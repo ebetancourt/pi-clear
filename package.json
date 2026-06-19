@@ -1,6 +1,6 @@
 {
   "name": "@hipdot/pi-clear",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "pi extension that adds /clear as an alias for the built-in /new command",
   "main": "index.ts",
   "type": "module",

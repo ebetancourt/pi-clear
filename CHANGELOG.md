@@ -1,3 +1,10 @@
+# 1.0.0 (2026-06-19)
+
+
+### Features
+
+* initial public release ([7f3cac7](https://github.com/ebetancourt/pi-clear/commit/7f3cac7ba48c228432aa567814389a00a4f4db48))
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
