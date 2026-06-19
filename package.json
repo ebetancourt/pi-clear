@@ -1,0 +1,38 @@
+{
+  "name": "@hipdot/pi-clear",
+  "version": "0.0.1",
+  "description": "pi extension that adds /clear as an alias for the built-in /new command",
+  "main": "index.ts",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "keywords": [
+    "pi",
+    "extension",
+    "clear",
+    "new",
+    "newSession"
+  ],
+  "license": "MIT",
+  "author": "Elliot Betancourt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ebetancourt/pi-clear.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ebetancourt/pi-clear/issues"
+  },
+  "homepage": "https://github.com/ebetancourt/pi-clear#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^0.79.8",
+    "@semantic-release/changelog": "6.0.3",
+    "@semantic-release/git": "10.0.1",
+    "semantic-release": "25.0.3"
+  }
+}
